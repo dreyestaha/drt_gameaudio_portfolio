@@ -1,205 +1,31 @@
-import { useState } from 'react';
+import Demos from "./components/Demos";
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Showreel from "./components/Showreel";
 
 
 function App() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      setMobileMenuOpen(false);
-    }
-  };
+  
 
   const currentYear = new Date().getFullYear();
 
   return (
-    <div className="bg-black text-white min-h-screen font-sans">
-      {/* Navbar */}
-        <nav className="fixed top-0 left-0 right-0 z-50 bg-gray-900/65 backdrop-blur-sm ">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex justify-between items-center h-16">
-              {/* Nombre del compositor */}
-              <h1 className="text-xl font-semibold tracking-widest">
-                DRT GAME AUDIO
-              </h1>
+    <div className="bg-cyan-950 text-white min-h-screen font-sans">
+      <div className="">
 
-              {/* Desktop Menu */}
-              <div className="hidden md:flex space-x-8">
-                <button
-                  onClick={() => scrollToSection('showreel')}
-                  className="text-gray-300 hover:text-white transition-colors scroll-smooth"
-                >
-                  Showreel
-                </button>
-                <button
-                  onClick={() => scrollToSection('demos')}
-                  className="text-gray-300 hover:text-white transition-colors"
-                >
-                  Demos
-                </button>
-                <button
-                  onClick={() => scrollToSection('games')}
-                  className="text-gray-300 hover:text-white transition-colors"
-                >
-                  Games
-                </button>
-                <button
-                  onClick={() => scrollToSection('other-projects')}
-                  className="text-gray-300 hover:text-white transition-colors"
-                >
-                  Other Projects
-                </button>
-                <button
-                  onClick={() => scrollToSection('about')}
-                  className="text-gray-300 hover:text-white transition-colors"
-                >
-                  About
-                </button>
-              </div>
+   
+      <header>
+        <Header />
+      </header>
 
-              
+      {/* Hero Section */}
+      <Hero />
 
-              {/* Mobile menu button */}
-              <button
-                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="md:hidden text-gray-300 hover:text-white"
-              >
-                <svg
-                  className="h-6 w-6"
-                  fill="none"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  {mobileMenuOpen ? (
-                    <path d="M6 18L18 6M6 6l12 12" />
-                  ) : (
-                    <path d="M4 6h16M4 12h16M4 18h16" />
-                  )}
-                </svg>
-              </button>
-            </div>
-          </div>
-
-          {/* Mobile Menu */}
-          {mobileMenuOpen && (
-            <div className="md:hidden bg-black border-t border-gray-800">
-              <div className="px-2 pt-2 pb-3 space-y-1">
-                <button
-                  onClick={() => scrollToSection('showreel')}
-                  className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-900"
-                >
-                  Showreel
-                </button>
-                <button
-                  onClick={() => scrollToSection('demos')}
-                  className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-900"
-                >
-                  Demos
-                </button>
-                <button
-                  onClick={() => scrollToSection('games')}
-                  className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-900"
-                >
-                  Games
-                </button>
-                <button
-                  onClick={() => scrollToSection('other-projects')}
-                  className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-900"
-                >
-                  Other Projects
-                </button>
-                <button
-                  onClick={() => scrollToSection('about')}
-                  className="block w-full text-left px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-900"
-                >
-                  About
-                </button>
-              </div>
-            </div>
-          )}
-        </nav>
-
-        {/* Main Content */}
         <main className="pt-16 ">
-          {/* Hero start */}
-          <section className='grid grid-cols-2 min-h-8/12 max-w-7xl border mx-auto'>
-            <div className='pt-40 px-20 flex flex-col items-end'>
-              <h1 className='text-9xl font-black'>DRT</h1>
-              <h2 className='text-5xl font-medium '>Game Audio</h2>
-
-            </div>
-            <div className='flex items-center'>
-              <img
-                src="https://placehold.co/400"
-                alt="Composer"
-                className="w-full h-auto"
-              />
-            </div>
-
-
-          </section>
-
-          {/* Showreel Section */}
-          <section
-            id="showreel"
-            className="min-h-screen flex mx-auto border max-w-7xl items-center justify-center px-4 py-20 scroll-smooth"
-          >
-            <div className="max-w-5xl w-full">
-              <h2 className="text-5xl font-bold mb-8">Showreel</h2>
-              
-              <div className="aspect-video bg-gray-900 rounded-lg overflow-hidden">
-                <iframe
-                  className="w-full h-full"
-                  src="https://www.youtube.com/embed/jSgdsWDctkU?si=M0OedxNVrIBxD1Vo" 
-                  title="Showreel"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                ></iframe>
-              </div>
-            </div>
-          </section>
-
-          {/* Demos Section */}
-          <section
-            id="demos"
-            className="px-4 pt-10 grid items-center grid-cols-2 grid-rows-2 border w-7xl mx-auto"
-          >
-            <h2 className="text-5xl font-bold border col-span-2">Demo</h2>
-            <div className="mx-full">
-              <div className="mx-auto border col-span-1 px-5">
-                <h3 className='text-3xl font-bold text-gray-200 mt-15 mb-5'>Music Demo</h3>
-                {/* SoundCloud embeds */}
-                <iframe className='max-w-7xl w-full mx-auto'
-                  height="300"
-                  scrolling="no"
-                  frameBorder="no"
-                  allow="autoplay"
-                  src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A1494097957&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
-                ></iframe>
-                {/* Añade más iframes según necesites */}
-              </div>
-            </div>
           
-            {/* Technical demo */}
+          <Showreel />
 
-            <div className="w-full mx-auto border">
-              <h3 className="text-3xl font-bold text-gray-200 mt-15 mb-5">Technical Demo <em className='font-style-italic font-semibold'>- Wwise -</em></h3>
-              <div className="aspect-video rounded-lg overflow-hidden flex justify-center items-center">
-                <iframe
-                  className="max-w-3xl w-full h-full border-0 "
-                  src="https://www.youtube.com/embed/5Y3G3wki2xU?si=1i0Hp4CFEJWu5tJ4"
-                  title="tech-demo"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                ></iframe>
-              </div>
-            </div>
-          </section>
+          <Demos/>  
 
 
           {/* Games Section */}
@@ -451,7 +277,8 @@ function App() {
           <div className="max-w-7xl mx-auto px-4 text-center text-gray-400">
             <p>© {currentYear} DRT. All rights reserved.</p>
           </div>
-        </footer>    
+        </footer>
+        </div>    
     </div>
   );
 }
