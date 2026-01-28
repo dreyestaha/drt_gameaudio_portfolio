@@ -13,7 +13,7 @@ export default function Hero() {
     >
         {/* Background Image */}
         <div 
-            className="absolute inset-0 bg-[url(/img/site/bg.jpg)] bg-no-repeat bg-cover bg-center opacity-80 -z-10 animate-fade-in animate-duration-700"
+            className="absolute inset-0 bg-[url(/img/site/bg.jpg)] bg-no-repeat bg-cover bg-center opacity-80 -z-10 animate-fade-in animate-duration-1000"
         />
       
         {/* Overlay gradient hacia negro */}
@@ -21,7 +21,7 @@ export default function Hero() {
             className="absolute inset-0 bg-linear-to-b from-transparent to-black -z-10"
         />
         <div className="">
-            <div className="p-8 rounded-lg animate-blurred-fade-in animate-duration-1000 ">
+            <div className="p-8 rounded-lg animate-blurred-fade-in animate-duration-2500 ">
                 <h1 className="text-4xl md:text-6xl font-bold mb-4">DRT GAME AUDIO</h1>
                 <p className="text-lg md:text-2xl mb-6">
                 Immersive Sound Design & Music for Games
