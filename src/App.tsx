@@ -4,13 +4,14 @@ import Hero from "./components/Hero";
 import Showreel from "./components/Showreel";
 
 
+
 function App() {
   
 
   const currentYear = new Date().getFullYear();
 
   return (
-    <div className="bg-cyan-950 text-white min-h-screen font-sans">
+    <div className="bg-black text-white min-h-screen font-sans">
       <div className="">
 
    
