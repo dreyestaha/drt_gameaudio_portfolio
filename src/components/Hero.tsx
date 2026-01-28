@@ -21,23 +21,28 @@ export default function Hero() {
             className="absolute inset-0 bg-linear-to-b from-transparent to-black -z-10"
         />
         <div className="">
-            <div className="p-8 rounded-lg animate-blurred-fade-in animate-duration-2500 ">
+            <div className="p-8 rounded-lg animate-blurred-fade-in animate-duration-2500">
                 <h1 className="text-4xl md:text-6xl font-bold mb-4">DRT GAME AUDIO</h1>
                 <p className="text-lg md:text-2xl mb-6">
                 Immersive Sound Design & Music for Games
                 </p>
+            </div>
+            <div className="flex justify-end animate-duration-2000 animate-delay-2000 animate-fade-in">
                 <button
                 onClick={() => {
-                    const element = document.getElementById('showreel');
+                    const element = document.getElementById('games');
                     if (element) {
                     element.scrollIntoView({ behavior: 'smooth', block: 'start' });
                     }
                 }}
-                className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded transition-colors"
+                className="
+                  animate-duration-1000 animate-delay-2000 animate-slide-in-right 
+                  bg-transparent hover:bg-cyan-900/50 text-gray-300 font-semibold 
+                  py-2 px-4 rounded border-gray-500 border-s-0 border-t-0 border-2"
                 >
-                View Showreel
+                Contact
                 </button>
-            </div>
+              </div>
       </div>
     </section>
   );
