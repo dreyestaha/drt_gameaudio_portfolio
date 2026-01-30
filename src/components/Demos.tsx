@@ -10,7 +10,7 @@ export default function Demos(){
             <div className="max-w-5xl w-full timeline-view animate-fade-in animate-range-[entry_20%_contain_30%]">
                 <h2 className="text-5xl font-bold  text-gray-100 w-xl tracking-widest timeline-view animate-range-[entry_20%_contain_30%] animate-slide-in-left">Demo</h2>
             </div>
-            <div className="max-w-5xl w-full timeline-view animate-fade-in animate-range-entry grid grid-cols-1gap-8">
+            <div className="max-w-5xl w-full timeline-view animate-fade-in animate-range-entry grid grid-cols-1 gap-8">
 
             
               {/* Technical demo */}

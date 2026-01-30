@@ -22,7 +22,7 @@ export default function Hero() {
         />
         <div className="">
             <div className="p-8 rounded-lg animate-blurred-fade-in animate-duration-2500">
-                <h1 className="text-4xl md:text-6xl font-bold mb-4">DRT GAME AUDIO</h1>
+                <h1 className="text-4xl md:text-6xl font-bold mb-4 md:tracking-[0.4em]">DRT GAME AUDIO</h1>
                 <p className="text-lg md:text-2xl mb-6">
                 Immersive Sound Design & Music for Games
                 </p>
