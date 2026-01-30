@@ -37,7 +37,7 @@ export default function Hero() {
                 }}
                 className="
                   animate-duration-1000 animate-delay-2000 animate-slide-in-right 
-                  bg-transparent hover:bg-cyan-900/50 text-gray-300 font-semibold 
+                  bg-transparent hover:bg-cyan-950/20 text-gray-300 font-semibold 
                   py-2 px-4 rounded border-gray-500 border-s-0 border-t-0 border-2"
                 >
                 Contact
