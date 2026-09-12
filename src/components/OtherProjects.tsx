@@ -115,7 +115,7 @@ export default function OtherProjects(){
                     <div className="aspect-video">
                       <img 
                         className='max-w-full w-auto p-6 object-cover rounded-lg'
-                        src="./src/assets/img/yanantin-tapa.png"  
+                        src="./public/img/assets/yanantin-tapa.png"  
                         alt="Yanantin, seis pieza para piano solo" 
                         />
                     </div>

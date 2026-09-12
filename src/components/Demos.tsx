@@ -15,7 +15,7 @@ export default function Demos(){
             
               {/* Technical demo */}
 
-                <div className="w-full mx-auto timeline-view animate-fade-in animate-range-entry">
+                {/* <div className="w-full mx-auto timeline-view animate-fade-in animate-range-entry">
                     <h3 className="text-2xl text-center font-bold text-gray-200 mt-15 mb-5">Technical Demo <em className='font-style-italic font-semibold'>- Wwise -</em></h3>
                     <div className="rounded-lg overflow-hidden flex justify-center items-center">
                         <iframe
@@ -26,7 +26,7 @@ export default function Demos(){
                         allowFullScreen
                         ></iframe>
                     </div>
-                </div>
+                </div> */}
                 {/* Music demo */}
                 <div className="mx-full timeline-view animate-fade-in animate-range-entry">
                     <div className="mx-auto  col-span-1 px-5 pt-10 max-w-5xl w-full timeline-view animate-fade-in animate-range-entry">

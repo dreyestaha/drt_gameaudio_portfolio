@@ -12,7 +12,7 @@ export default function About(){
               <div className="flex flex-col md:flex-row gap-8 items-center">
                 <div className="w-64 h-64 rounded-lg overflow-hidden shrink-0">
                   <img
-                    src="./src/assets/img/drt.jpg"
+                    src="public/img/assets/DanielReyes.jpg"
                     alt="Composer"
                     className="w-full"
                   />
