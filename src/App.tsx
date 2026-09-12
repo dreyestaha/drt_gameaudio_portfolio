@@ -6,6 +6,7 @@ import Games from "./components/Games";
 import OtherProjects from "./components/OtherProjects";
 import About from "./components/About";
 import Footer from "./components/Footer";
+import Contact from "./components/Contact";
 
 
 function App() {
@@ -47,11 +48,17 @@ function App() {
 
           </section>
         </main>
-
+        
+        {/* Contact */}
+          <section>
+            <Contact/>
+          </section>
         {/* Footer */}
         <Footer/>
         
-        </div>    
+        </div>
+
+        
     </div>
   );
 }

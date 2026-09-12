@@ -8,7 +8,7 @@ export default function About(){
             className="flex items-center justify-center px-4 py-20  from-black to-gray-900"
           >
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-4xl font-bold mb-12 text-center">About</h2>
+              <h2 className="text-5xl font-bold text-gray-100 mb-12">About</h2>
               <div className="flex flex-col md:flex-row gap-8 items-center">
                 <div className="w-64 h-64 rounded-lg overflow-hidden shrink-0">
                   <img

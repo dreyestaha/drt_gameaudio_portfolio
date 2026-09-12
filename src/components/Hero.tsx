@@ -30,18 +30,18 @@ export default function Hero() {
             <div className="flex justify-end animate-duration-2000 animate-delay-2000 animate-fade-in">
                 <button
                 onClick={() => {
-                    const element = document.getElementById('games');
-                    if (element) {
+                  const element = document.getElementById('contact');
+                  if (element) {
                     element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }
+                  }
                 }}
                 className="
                   animate-duration-1000 animate-delay-2000 animate-slide-in-right 
                   bg-transparent hover:bg-cyan-950/20 text-gray-300 font-semibold 
-                  py-2 px-4 rounded border-gray-500 border-s-0 border-t-0 border-2"
-                >
+                  py-2 px-4 rounded border-gray-500 border-s-0 border-t-0 border-2 "
+              >
                 Contact
-                </button>
+              </button>
               </div>
       </div>
     </section>
