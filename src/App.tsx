@@ -12,10 +12,7 @@ import Contact from "./components/Contact";
 function App() {
   
   return (
-    <div className="bg-black text-white min-h-screen font-sans">
-      <div className="">
-
-   
+    <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
       <header>
         <Header />
       </header>
@@ -24,13 +21,9 @@ function App() {
       <Hero />
 
         <main className="pt-16 ">
-          <section className="">
-            <div className="bg-[url(/img/site/bg2.jpg)] bg-cover bg-scroll z-20"/>
+          <section>
               <Showreel />
-              
               <Demos/>  
-            
-
           </section>
 
           <section>
@@ -55,10 +48,6 @@ function App() {
           </section>
         {/* Footer */}
         <Footer/>
-        
-        </div>
-
-        
     </div>
   );
 }
