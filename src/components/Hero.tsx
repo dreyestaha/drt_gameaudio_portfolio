@@ -1,4 +1,3 @@
-import Equalizer from "./Equalizer";
 import { btnPrimary, btnSecondary } from "./ui";
 
 const goTo = (id: string) => {
@@ -24,8 +23,6 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-linear-to-b from-transparent via-black/20 to-black -z-10"
       />
-
-      <Equalizer />
 
       <div className="relative z-10 w-full max-w-6xl pt-16">
         <div className="p-4 sm:p-8 animate-blurred-fade-in animate-duration-2500">
