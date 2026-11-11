@@ -8,46 +8,22 @@ import About from "./components/About";
 import Footer from "./components/Footer";
 import Contact from "./components/Contact";
 
-
 function App() {
-  
   return (
-    <div className="bg-black text-white min-h-screen font-sans overflow-x-hidden">
-      <header>
-        <Header />
-      </header>
-
-      {/* Hero Section */}
+    <div className="bg-black text-white min-h-svh font-sans overflow-x-hidden">
+      <Header />
       <Hero />
 
-        <main className="pt-16 ">
-          <section>
-              <Showreel />
-              <Demos/>  
-          </section>
+      <main>
+        <Showreel />
+        <Demos />
+        <Games />
+        <OtherProjects />
+        <About />
+        <Contact />
+      </main>
 
-          <section>
-            <Games />
-          </section>
-
-          {/* Other Projects Section */}
-          <section>
-            <OtherProjects/>
-          </section>
-
-          {/* About Section */}
-          <section>
-            <About/>
-
-          </section>
-        </main>
-        
-        {/* Contact */}
-          <section>
-            <Contact/>
-          </section>
-        {/* Footer */}
-        <Footer/>
+      <Footer />
     </div>
   );
 }

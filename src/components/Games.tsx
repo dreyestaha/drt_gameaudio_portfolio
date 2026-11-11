@@ -1,28 +1,26 @@
 import { type game } from "../types"
 import { db } from "../data/gamesdb"
 import GameCard from "./GameCard"
+import SectionTitle from "./SectionTitle"
 
-
-export default function Games(){
+export default function Games() {
   const games: game[] = db;
 
-  
   return (
-    <div 
+    <section
       id="games"
-      className="min-h-screen  mx-auto max-w-7xl items-center justify-center px-5 py-8 flex flex-col" > 
-      <div className="max-w-5xl w-full timeline-view animate-fade-in animate-range-[entry_20%_contain_30%] py-10 ">
-        <h2 className="text-5xl font-bold  text-gray-100 w-xl tracking-widest timeline-view animate-range-[entry_20%_contain_30%] animate-slide-in-left">Games</h2>
+      className="scroll-mt-16 mx-auto max-w-7xl px-4 sm:px-5 py-16 sm:py-24"
+    >
+      <div className="max-w-5xl mx-auto w-full">
+        <div className="timeline-view animate-fade-in animate-range-[entry_20%_contain_30%]">
+          <SectionTitle>Games</SectionTitle>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 w-full gap-6 sm:gap-10">
+          {games.map((game) => (
+            <GameCard key={game.name} game={game} />
+          ))}
+        </div>
       </div>
-      <div className="grid grid-cols-1 lg:grid-cols-2 max-w-5xl w-full gap-10 p-5">
-        {games.map((game) => (
-          <GameCard
-            key={game.name}
-            game={game}
-          />
-        ))}
-      </div>
-    </div>
+    </section>
   )
-  }
-
+}

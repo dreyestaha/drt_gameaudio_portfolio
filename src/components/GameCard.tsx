@@ -28,14 +28,15 @@ export default function GameCard({game} : GameProp) {
     };
 
     return (
-      <div>
-          <div className="bg-gray-800/70 rounded-lg overflow-hidden hover:transform hover:bg-gray-800/90 transition-transform timeline-view animate-fade-in animate-range-entry">
+      <div className="h-full">
+          <div className="h-full bg-gray-800/70 rounded-lg overflow-hidden hover:bg-gray-800/90 transition-colors timeline-view animate-fade-in animate-range-entry">
             <div className="aspect-video">
                     {!showVideo ? (
-                        <img 
+                        <img
                             src={`/img/games/${image}`}
                             alt={name}
-                            className="w-full object-cover cursor-pointer p-5"
+                            loading="lazy"
+                            className={`w-full h-full object-cover p-3 sm:p-5 ${videoId ? 'cursor-pointer' : ''}`}
                             onClick={handleImageClick}
                         />
                     ) : (
@@ -51,15 +52,16 @@ export default function GameCard({game} : GameProp) {
                     )}
             </div>
             
-              <div className="p-6">
-                <a 
-                href={link} 
+              <div className="p-4 sm:p-6">
+                <a
+                href={link}
                 target='_blank'
+                rel="noopener noreferrer"
                 title={`Visit ${name} itch.io page`}
                 >
                   <h3 className="text-xl font-semibold mb-2">{name}</h3>
                   <p className="text-gray-400">{description}</p>
-                  <p className="text-mg text-gray-500 text-right italic">{workdone}</p>
+                  <p className="text-sm text-gray-500 text-right italic mt-2">{workdone}</p>
                 </a>
               </div>
           </div>

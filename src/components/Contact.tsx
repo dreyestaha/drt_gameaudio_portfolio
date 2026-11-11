@@ -2,6 +2,7 @@
 // ContactSection.tsx
 import { useRef, useState } from 'react';
 import emailjs from '@emailjs/browser';
+import SectionTitle from './SectionTitle';
 
 export default function ContactSection() {
   const form = useRef<HTMLFormElement>(null);
@@ -21,13 +22,12 @@ export default function ContactSection() {
   };
 
   return (
-    <section className='px-4 pt-10'>
-        <h2 className="text-5xl font-bold text-gray-100 mb-12">
-          Contact
-        </h2>
+    <section id="contact" className='scroll-mt-16 px-4 sm:px-5 py-16 sm:py-24'>
+      <div className="max-w-4xl mx-auto">
+        <SectionTitle>Contact</SectionTitle>
+      </div>
       <div
-        id="contact"
-        className="flex flex-col items-center justify-center min-h-screen px-4 text-gray-300"
+        className="flex flex-col items-center justify-center text-gray-300"
       >
 
         <form

@@ -1,24 +1,28 @@
+import SectionTitle from "./SectionTitle";
+
 export default function Showreel() {
   return (
-    
     <section
-    id="showreel"
-    className="min-h-screen flex mx-auto max-w-7xl items-center justify-center px-4 py-5 "
+      id="showreel"
+      className="scroll-mt-16 mx-auto max-w-7xl px-4 sm:px-5 py-16 sm:py-24"
     >
-    <div className="max-w-5xl w-full timeline-view animate-fade-in animate-range-entry">
-        <h2 className="text-5xl font-bold pb-5 text-gray-100 mb-8 w-xl tracking-widest timeline-view animate-range-[entry_20%_contain_30%] animate-slide-in-left">Showreel</h2>
-        
-        <div className="aspect-video max-w-3xl m-auto rounded-lg overflow-hidden flex items-center justify-center
-            scroll-smooth timeline-view animate-range-[entry_10%_contain_30%] animate-fade-in">
-            <iframe
-                className="max-w-3xl  aspect-video m-auto "
-                src="https://www.youtube.com/embed/jSgdsWDctkU?si=M0OedxNVrIBxD1Vo" 
-                title="Showreel"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-            ></iframe>
+      <div className="max-w-5xl mx-auto w-full timeline-view animate-fade-in animate-range-entry">
+        <SectionTitle>Showreel</SectionTitle>
+
+        <div
+          className="aspect-video w-full max-w-3xl mx-auto rounded-lg overflow-hidden
+            timeline-view animate-range-[entry_10%_contain_30%] animate-fade-in"
+        >
+          <iframe
+            className="w-full h-full border-0"
+            src="https://www.youtube.com/embed/jSgdsWDctkU?si=M0OedxNVrIBxD1Vo"
+            title="Showreel"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          ></iframe>
         </div>
-    </div>
+      </div>
     </section>
-    )
-};
+  );
+}
