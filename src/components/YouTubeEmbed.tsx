@@ -41,8 +41,8 @@ export default function YouTubeEmbed({ id, title, className = "" }: Props) {
             className="w-full h-full object-cover"
           />
           <span className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/10 transition-colors">
-            <span className="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-black/70 border border-gray-400 group-hover:bg-black/85">
-              <svg viewBox="0 0 24 24" className="h-7 w-7 translate-x-0.5 fill-white" aria-hidden="true">
+            <span className="flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-black/70 border border-accent/70 transition group-hover:bg-accent group-hover:scale-105">
+              <svg viewBox="0 0 24 24" className="h-7 w-7 translate-x-0.5 fill-white group-hover:fill-black" aria-hidden="true">
                 <path d="M8 5v14l11-7z" />
               </svg>
             </span>
