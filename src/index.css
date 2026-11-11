@@ -34,7 +34,7 @@
 
 .hero-zoom {
   will-change: transform;
-  animation: hero-zoom 30s ease-in-out infinite alternate;
+  animation: hero-zoom 10s ease-in-out infinite alternate;
 }
 
 .hero-halo {
