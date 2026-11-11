@@ -27,7 +27,7 @@ export default function Hero() {
       {/* Halo de acento que "respira" detrás del título */}
       <div
         aria-hidden="true"
-        className="hero-halo pointer-events-none absolute left-1/2 top-[45%] -z-10 h-72 w-[min(90vw,42rem)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent blur-3xl"
+        className="hero-halo pointer-events-none absolute left-1/2 top-[45%] -z-10 h-96 w-[min(110vw,56rem)] rounded-full bg-accent blur-3xl"
       />
 
       <div className="relative z-10 w-full max-w-6xl pt-16">
