@@ -19,30 +19,27 @@
     transform: scale(1);
   }
   to {
-    transform: scale(1.2);
+    transform: scale(1.08);
   }
 }
 
 @keyframes hero-halo {
   from {
-    opacity: 0.25;
-    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.12;
   }
   to {
-    opacity: 0.55;
-    transform: translate(-50%, -50%) scale(1.15);
+    opacity: 0.3;
   }
 }
 
 .hero-zoom {
   will-change: transform;
-  animation: hero-zoom 18s ease-in-out infinite alternate;
+  animation: hero-zoom 30s ease-in-out infinite alternate;
 }
 
 .hero-halo {
-  opacity: 0.45;
-  transform: translate(-50%, -50%);
-  animation: hero-halo 4.5s ease-in-out infinite alternate;
+  opacity: 0.2;
+  animation: hero-halo 6s ease-in-out infinite alternate;
 }
 
 /* Navegadores sin scroll-driven animations (Safari/Firefox antiguos):
