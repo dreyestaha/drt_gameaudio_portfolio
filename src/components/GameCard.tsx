@@ -29,7 +29,7 @@ export default function GameCard({game} : GameProp) {
 
     return (
       <div className="h-full">
-          <div className="h-full bg-gray-800/70 rounded-lg overflow-hidden hover:bg-gray-800/90 transition-colors timeline-view animate-fade-in animate-range-entry">
+          <div className="h-full bg-gray-800/70 rounded-lg overflow-hidden hover:bg-gray-800/90 transition [@media(hover:hover)]:hover:-translate-y-1 timeline-view animate-fade-in animate-range-entry">
             <div className="aspect-video">
                     {!showVideo ? (
                         <img

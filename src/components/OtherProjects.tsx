@@ -1,31 +1,13 @@
 import SectionTitle from "./SectionTitle";
+import YouTubeEmbed from "./YouTubeEmbed";
 
-const ytAllow =
-  "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-
-type Video = { id: string; si: string; title: string };
+type Video = { id: string; title: string };
 
 const experiments: Video[] = [
-  { id: "j4ELCntDXrM", si: "bhRnV2IkX7lnnD51", title: "Experimento n° 1" },
-  { id: "hm9nsX7Sw4I", si: "jXgHZTdvtaE6HFNh", title: "Experimento n° 2" },
-  { id: "cNQe92X6q9Y", si: "ev24opQWJAHB5tp2", title: "Experimento n° 3" },
+  { id: "j4ELCntDXrM", title: "Experimento n° 1" },
+  { id: "hm9nsX7Sw4I", title: "Experimento n° 2" },
+  { id: "cNQe92X6q9Y", title: "Experimento n° 3" },
 ];
-
-function VideoFrame({ id, si, title }: Video) {
-  return (
-    <div className="aspect-video bg-gray-800">
-      <iframe
-        className="border-0 w-full h-full"
-        src={`https://www.youtube.com/embed/${id}?si=${si}`}
-        title={title}
-        loading="lazy"
-        allow={ytAllow}
-        referrerPolicy="strict-origin-when-cross-origin"
-        allowFullScreen
-      />
-    </div>
-  );
-}
 
 export default function OtherProjects() {
   return (
@@ -39,7 +21,7 @@ export default function OtherProjects() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
           {/* Trazos I */}
           <div className="bg-gray-900 rounded-lg p-4 sm:p-6 hover:bg-gray-800 transition-colors">
-            <VideoFrame id="eGKtyFTs-gE" si="GueJrKePlHjxo-10" title="Trazos I" />
+            <YouTubeEmbed id="eGKtyFTs-gE" title="Trazos I" />
             <a
               href="https://www.youtube.com/watch?v=eGKtyFTs-gE&list=RDeGKtyFTs-gE&start_radio=1"
               target="_blank"
@@ -57,7 +39,7 @@ export default function OtherProjects() {
 
           {/* Trazos II */}
           <div className="bg-gray-900 rounded-lg p-4 sm:p-6 hover:bg-gray-800 transition-colors">
-            <VideoFrame id="DmHzCf5pCbU" si="ujod7l3bkOf9BgcL" title="Trazos II" />
+            <YouTubeEmbed id="DmHzCf5pCbU" title="Trazos II" />
             <a
               href="https://www.youtube.com/watch?v=DmHzCf5pCbU&list=RDDmHzCf5pCbU&start_radio=1"
               target="_blank"
@@ -77,7 +59,7 @@ export default function OtherProjects() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {experiments.map((exp) => (
                 <div key={exp.id}>
-                  <VideoFrame {...exp} />
+                  <YouTubeEmbed {...exp} />
                   <a
                     href={`https://www.youtube.com/watch?v=${exp.id}`}
                     target="_blank"
@@ -105,7 +87,7 @@ export default function OtherProjects() {
             <div className="p-4 sm:p-6">
               <img
                 className="w-full h-auto md:h-full object-contain md:object-cover rounded-lg"
-                src="/img/assets/yanantin-tapa.png"
+                src="/img/assets/yanantin-tapa.webp"
                 alt="Yanantin, six pieces for solo piano"
                 loading="lazy"
               />

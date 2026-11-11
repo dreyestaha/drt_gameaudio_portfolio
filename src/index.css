@@ -1,2 +1,25 @@
 @import "tailwindcss";
 @import 'tailwind-animations';
+
+/* Navegadores sin scroll-driven animations (Safari/Firefox antiguos):
+   dejar el contenido visible y sin animación en vez de que se quede
+   a medio fade o invisible. */
+@supports not (animation-timeline: view()) {
+  .timeline-view {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Respetar la preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .timeline-view {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

@@ -10,7 +10,7 @@ export default function Hero() {
     >
       {/* Background Image */}
       <div
-        className="absolute inset-0 bg-[url(/img/site/bg.jpg)] bg-no-repeat bg-cover bg-center opacity-80 -z-10 animate-fade-in animate-duration-1000"
+        className="absolute inset-0 bg-[url(/img/site/bg.webp)] bg-no-repeat bg-cover bg-center opacity-80 -z-10 animate-fade-in animate-duration-1000"
       />
 
       {/* Overlay gradient hacia negro */}

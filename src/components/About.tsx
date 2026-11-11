@@ -11,7 +11,7 @@ export default function About() {
         <div className="flex flex-col md:flex-row gap-8 items-center">
           <div className="w-48 h-48 sm:w-64 sm:h-64 rounded-lg overflow-hidden shrink-0">
             <img
-              src="/img/assets/DanielReyes.jpg"
+              src="/img/assets/DanielReyes.webp"
               alt="Composer"
               loading="lazy"
               className="w-full h-full object-cover"

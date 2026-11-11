@@ -1,4 +1,5 @@
 import SectionTitle from "./SectionTitle";
+import YouTubeEmbed from "./YouTubeEmbed";
 
 export default function Showreel() {
   return (
@@ -13,14 +14,7 @@ export default function Showreel() {
           className="aspect-video w-full max-w-3xl mx-auto rounded-lg overflow-hidden
             timeline-view animate-range-[entry_10%_contain_30%] animate-fade-in"
         >
-          <iframe
-            className="w-full h-full border-0"
-            src="https://www.youtube.com/embed/jSgdsWDctkU?si=M0OedxNVrIBxD1Vo"
-            title="Showreel"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-          ></iframe>
+          <YouTubeEmbed id="jSgdsWDctkU" title="Showreel" className="h-full" />
         </div>
       </div>
     </section>
