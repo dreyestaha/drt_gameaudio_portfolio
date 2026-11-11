@@ -3,7 +3,7 @@ export default function Hero() {
     <section
       id="hero"
       className="
-        relative overflow-hidden
+        relative isolate overflow-hidden
         flex flex-col items-center justify-center text-center min-h-svh px-4 w-full
         timeline-view animate-range-exit animate-fade-out
       "
@@ -18,9 +18,9 @@ export default function Hero() {
         className="absolute inset-0 bg-linear-to-b from-transparent to-black -z-10"
       />
 
-      <div className="relative z-10 w-full max-w-4xl">
+      <div className="relative z-10 w-full max-w-6xl">
         <div className="p-4 sm:p-8 rounded-lg animate-blurred-fade-in animate-duration-2500">
-          <h1 className="text-4xl md:text-6xl font-bold mb-4 wrap-break-word md:tracking-[0.4em]">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 wrap-break-word md:tracking-[0.25em] lg:tracking-[0.4em]">
             DRT GAME AUDIO
           </h1>
           <p className="text-lg md:text-2xl mb-6">

@@ -36,7 +36,7 @@ export default function GameCard({game} : GameProp) {
                             src={`/img/games/${image}`}
                             alt={name}
                             loading="lazy"
-                            className={`w-full h-full object-cover p-3 sm:p-5 ${videoId ? 'cursor-pointer' : ''}`}
+                            className={`w-full h-full object-contain p-3 sm:p-5 ${videoId ? 'cursor-pointer' : ''}`}
                             onClick={handleImageClick}
                         />
                     ) : (

@@ -86,7 +86,7 @@ export default function OtherProjects() {
           <div className="md:col-span-2 bg-gray-900 grid grid-cols-1 md:grid-cols-2 rounded-xl hover:bg-gray-800 transition-colors">
             <div className="p-4 sm:p-6">
               <img
-                className="w-full h-auto md:h-full object-contain md:object-cover rounded-lg"
+                className="w-full h-auto object-contain rounded-lg"
                 src="/img/assets/yanantin-tapa.webp"
                 alt="Yanantin, six pieces for solo piano"
                 loading="lazy"

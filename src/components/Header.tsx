@@ -35,7 +35,7 @@ export default function Header() {
       {/* Fondo al tocar fuera del menú (móvil) */}
       {mobileMenuOpen && (
         <div
-          className="md:hidden fixed inset-0 -z-10"
+          className="lg:hidden fixed inset-0 -z-10"
           onClick={() => setMobileMenuOpen(false)}
           aria-hidden="true"
         />
@@ -51,12 +51,12 @@ export default function Header() {
               DRT GAME AUDIO
             </span>
 
-            <div className="hidden md:flex space-x-8">
+            <div className="hidden lg:flex space-x-8">
               {links.map(({ id, label }) => (
                 <button
                   key={id}
                   onClick={() => scrollToSection(id)}
-                  className="text-gray-300 hover:text-white transition-colors"
+                  className="text-gray-300 hover:text-white transition-colors whitespace-nowrap"
                 >
                   {label}
                 </button>
@@ -69,7 +69,7 @@ export default function Header() {
               aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-menu"
-              className="md:hidden -mr-2 p-2 text-gray-300 hover:text-white"
+              className="lg:hidden -mr-2 p-2 text-gray-300 hover:text-white"
             >
               <svg
                 className="h-6 w-6"
@@ -95,7 +95,7 @@ export default function Header() {
         {mobileMenuOpen && (
           <div
             id="mobile-menu"
-            className="md:hidden bg-black border-t border-gray-800"
+            className="lg:hidden bg-black border-t border-gray-800"
           >
             <div className="px-2 pt-2 pb-3 space-y-1">
               {links.map(({ id, label }) => (
