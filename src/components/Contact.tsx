@@ -37,6 +37,54 @@ export default function ContactSection() {
               Have a game in the works? Tell me about your project, its mood and what
               you need, and I'll get back to you.
             </p>
+
+            <ul className="mt-8 space-y-4">
+              <li>
+                <a
+                  href="mailto:dreyest@gmail.com"
+                  className="group inline-flex items-center gap-3 text-gray-200 hover:text-accent transition-colors"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-6 w-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                  dreyest@gmail.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/drt_composer/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-3 text-gray-200 hover:text-accent transition-colors"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-6 w-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+                  </svg>
+                  @drt_composer
+                </a>
+              </li>
+            </ul>
           </div>
 
           <form
