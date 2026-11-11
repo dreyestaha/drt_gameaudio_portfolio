@@ -13,6 +13,35 @@
   outline-offset: 3px;
 }
 
+/* Hero: zoom lento del fondo y halo que respira */
+@keyframes hero-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes hero-halo {
+  from {
+    opacity: 0.12;
+  }
+  to {
+    opacity: 0.3;
+  }
+}
+
+.hero-zoom {
+  will-change: transform;
+  animation: hero-zoom 30s ease-in-out infinite alternate;
+}
+
+.hero-halo {
+  opacity: 0.2;
+  animation: hero-halo 6s ease-in-out infinite alternate;
+}
+
 /* Navegadores sin scroll-driven animations (Safari/Firefox antiguos):
    dejar el contenido visible y sin animación en vez de que se quede
    a medio fade o invisible. */
@@ -28,6 +57,10 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .hero-zoom,
+  .hero-halo {
+    animation: none;
   }
   .timeline-view {
     animation: none !important;

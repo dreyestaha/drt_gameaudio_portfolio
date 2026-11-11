@@ -15,13 +15,19 @@ export default function Hero() {
       "
     >
       {/* Background Image */}
-      <div
-        className="absolute inset-0 bg-[url(/img/site/bg.webp)] bg-no-repeat bg-cover bg-center opacity-80 -z-10 animate-fade-in animate-duration-1000"
-      />
+      <div className="absolute inset-0 -z-10 overflow-hidden opacity-80 animate-fade-in animate-duration-1000">
+        <div className="hero-zoom absolute inset-0 bg-[url(/img/site/bg.webp)] bg-no-repeat bg-cover bg-center" />
+      </div>
 
       {/* Overlay gradient hacia negro */}
       <div
         className="absolute inset-0 bg-linear-to-b from-transparent via-black/20 to-black -z-10"
+      />
+
+      {/* Halo de acento que "respira" detrás del título */}
+      <div
+        aria-hidden="true"
+        className="hero-halo pointer-events-none absolute left-1/2 top-[45%] -z-10 h-72 w-[min(90vw,42rem)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent blur-3xl"
       />
 
       <div className="relative z-10 w-full max-w-6xl pt-16">
